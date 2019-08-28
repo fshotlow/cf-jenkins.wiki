@@ -9,4 +9,6 @@ ls -s /opt/any/bin/ant /usr/bin/ant
 
 ```
 
+Edit Jenkins to add Ant
+
 Install Ant Tools
