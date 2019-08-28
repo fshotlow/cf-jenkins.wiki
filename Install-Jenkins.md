@@ -5,10 +5,11 @@ yum install -y java-1.8.0-openjdk java-1.8.0-openjdk-devel unzip wget nano
 ```
 
 update localtime
-``
+
+```
 mv /etc/localtime /etc/localtime.bak
 ls -s /usr/share/zoneinfo/America/Chicago /etc/localtime
-``
+```
 
 Set ssh-keygen for root. 
 
