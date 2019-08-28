@@ -32,6 +32,9 @@ Find jenkins inital password
 Create admin user
 
 Install plug-ins
+- all GitHub plugins
+- green balls
+- blue ocean
 
 Configure GitHub token
 
