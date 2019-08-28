@@ -7,10 +7,10 @@ unzip ant-contrib-1.0b3-bin.zip
 
 move ant-contrib-1.0b3.jar to Jenkins tools
 
-``
+```
 cp ant-contrib-1.0b3.jar /var/lib/jenkins/tools
 chown -R jenkins:jenkins /var/lib/jenkins/tools
-``
+```
 
 add JSCH jar
 
