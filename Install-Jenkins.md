@@ -28,3 +28,11 @@ goto browser `IP_address:8080`
 Find jenkins inital password
 
 ``cat /var/lib/jenkins/secrets/initialAdminPassword``
+
+Create admin user
+
+Install plug-ins
+
+Configure GitHub token
+
+goto Install Ant
